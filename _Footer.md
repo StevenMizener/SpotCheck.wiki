@@ -1,1 +1,1 @@
-> ### **SpotCheck Provides a Powerful File Size Invariant Method for Comparing Large File Contents**
+> ### **SpotCheck Provides a Powerful File Size Invariant Method for Comparing Binary File Contents**
